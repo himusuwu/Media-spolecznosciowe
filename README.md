@@ -31,8 +31,6 @@ javac -d build task08/Main.java
 java -cp build task08.Main
 ```
 
-Uwaga: powyższe polecenie `find` działa w powłokach UNIX (macOS, Linux). Alternatywnie możesz użyć IDE (IntelliJ, VS Code) do kompilacji i uruchomienia.
-
 ## Co zawierają zadania
 - **P1_CreatingStreams** — przykłady tworzenia strumieni i wypisywania elementów.
 - **P2_FilterAndMap** — filtracja, mapowanie, `distinct`, formatowanie wyników.
