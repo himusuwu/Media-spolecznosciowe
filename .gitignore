@@ -1,0 +1,13 @@
+/build
+/2526L_GUI_zad_08.pdf
+/task08.zip
+
+# macOS
+.DS_Store
+
+# Compiled Java classes
+*.class
+
+# IDE settings
+.idea/
+.vscode/
